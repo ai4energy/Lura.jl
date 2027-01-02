@@ -1,0 +1,19 @@
+# Julia build, coverage, and manifest artifacts
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+Manifest.toml
+docs/build/
+docs/site/
+
+# Precompiled proprietary ESML runtime binaries (must not be committed)
+*.so
+*.dll
+*.dylib
+
+# Temporary files, caches, and editor/OS artifacts
+*.tmp
+.cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
